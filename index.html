@@ -33,9 +33,9 @@ svg text{font-family:inherit}
 .cta{display:inline-block;margin-top:30px;padding:16px 28px;border-radius:99px;background:var(--glow);color:#fff;font-weight:800;text-decoration:none}
 footer{padding:40px 7vw;color:var(--mut);font-size:12px;border-top:1px solid #1C2A40}
 </style></head><body>
-<nav><b style="display:flex;align-items:center;gap:10px;font-family:'Zen Dots',sans-serif;letter-spacing:.08em"><img src="logo-mark.png" alt="" style="height:30px">KINEMATISCH</b><span><a href="#problem">Problem</a><a href="#edge">Edge</a><a href="#solution">Solution</a><a href="#plan">Plan</a><a href="#team">Team</a><a href="#contact">Contact</a></span></nav>
+<nav><b style="display:flex;align-items:center;gap:10px;font-family:'Zen Dots',sans-serif;letter-spacing:.08em"><img src="logo-mark.png" alt="" style="height:30px;width:auto;flex:none">KINEMATISCH</b><span><a href="#problem">Problem</a><a href="#edge">Edge</a><a href="#solution">Solution</a><a href="#plan">Plan</a><a href="#team">Team</a><a href="#contact">Contact</a></span></nav>
 
-<section class="hero"><img src="logo-mark.png" alt="Kinematisch logo" style="height:110px;margin-bottom:26px"><p class="ey">Kine Ride · in development</p><h1>The airbag<br><span class="g">racers will wear.</span></h1>
+<section class="hero"><img src="logo-mark.png" alt="Kinematisch logo" style="height:110px;width:auto;align-self:flex-start;margin-bottom:26px"><p class="ey">Kine Ride · in development</p><h1>The airbag<br><span class="g">racers will wear.</span></h1>
 <p class="lead" style="margin-top:28px">A featherweight airbag for the collarbones and shoulders, worn under any jersey. Designed from real crashes.</p>
 <div style="margin-top:26px"><span class="pill">150–300 g design target</span><span class="pill">Under any jersey</span><span class="pill">Fit for women and men</span></div></section>
 
@@ -60,10 +60,15 @@ footer{padding:40px 7vw;color:var(--mut);font-size:12px;border-top:1px solid #1C
 <p class="lead">Collarbone, shoulder blade, upper arm and ribs: 51% of the fractures in the cohort, all within the area Kine Ride is designed to cover.</p></div>
 <div class="card rv"><svg id="zone" class="chart" viewBox="0 0 420 420"></svg></div></div></section>
 
-<section id="solution"><p class="ey">The solution</p><div class="two"><div class="rv"><h2>Invisible until it <span class="g">matters.</span></h2>
+<section id="solution"><p class="ey">The solution</p><div class="two"><div class="rv"><h2>Protection where it <span class="g">counts.</span></h2>
 <p class="lead">Kine Ride packs flat into slim straps under your jersey. In a crash it fills wide, flat cushions over the shoulders and collarbones in milliseconds.</p>
 <div style="margin-top:20px"><span class="pill">One CO₂ cartridge</span><span class="pill">Re-armable</span><span class="pill">No pyrotechnics</span><span class="pill">Personalised fit</span></div></div>
 <div class="rv"><img src="airbag-inflated.jpg" alt="Kine Ride concept inflated on a body model, front, side and back" style="width:100%;border-radius:20px;background:#fff"><p class="mut">Kine Ride concept, inflated, on a body model. Orange: modelled injury risk.</p></div></div></section>
+
+<section style="min-height:auto;padding-top:40px"><div class="two" style="grid-template-columns:1fr 1fr;gap:28px">
+<img class="rv" src="inflated-front.jpg" alt="Concept image: rider in race kit with Kine Ride inflated under the jersey, front" style="width:100%;border-radius:20px">
+<img class="rv" src="inflated-rear.jpg" alt="Concept image: rider in race kit with Kine Ride inflated under the jersey, back" style="width:100%;border-radius:20px"></div>
+<p class="mut" style="margin-top:14px">Inflated, under the jersey. AI-generated concept images.</p></section>
 
 <section><p class="ey">Simulated</p><h2>From 6.1 kN to <span class="g">2.3 kN.</span></h2>
 <p class="lead">Modelled force through the collarbone when a shoulder hits the ground at 5 m/s. Without an airbag it breaks. With the Kine Ride concept it stays under the fracture line.</p>
@@ -98,9 +103,13 @@ footer{padding:40px 7vw;color:var(--mut);font-size:12px;border-top:1px solid #1C
 <section id="team"><p class="ey">Team</p><h2>Two TU Delft alumni. <span class="g">One mission.</span></h2>
 <div class="grid rv"><div class="card"><b style="font-size:22px">Dr Jonathan Wei</b><p class="mut">Biomedical engineer. Wearable and implantable sensing, medical device regulation, data science. Postdoc at TU Delft.</p></div><div class="card"><b style="font-size:22px">Dr Pavlo Bazilinskyy</b><p class="mut">Assistant professor, TU Eindhoven. PhD and postdoc at TU Delft. Road user safety, human factors, AI and vision models.</p></div></div></section>
 
+<section style="min-height:auto"><div class="two"><div class="rv"><p class="ey">Every day</p><h2>Invisible until it <span class="g">matters.</span></h2><p class="lead">Packed flat under a normal race jersey. You would never know it is there.</p></div>
+<img class="rv" src="not-inflated.jpg" alt="Concept image: rider in race kit with Kine Ride packed under the jersey" style="width:100%;max-width:520px;justify-self:center;border-radius:20px;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)"></div></section>
+
 <section id="contact" style="min-height:70vh"><p class="ey">Join the ride</p><h2>Teams, riders, partners and investors: <span class="g">let’s talk.</span></h2><p class="lead">kinematisch [at] samuraijon.com</p></section>
 
-<footer>Kinematisch (in formation). Kine Ride is in development and is not yet a certified protective product. Hero photo: “2026 UCI Road World Championships Women’s road race – Chambly peloton”, One of Many Tims, CC BY 4.0, via Wikimedia Commons.</footer>
+<div style="height:70vh;background:linear-gradient(180deg,var(--bg),rgba(6,11,20,0) 45%),url(ride.jpg) center 60%/cover" role="img" aria-label="Concept image: rider climbing a mountain road"></div>
+<footer>Kinematisch (in formation). Kine Ride is in development and is not yet a certified protective product. Rider images are AI-generated concepts. Hero photo: “2026 UCI Road World Championships Women’s road race – Chambly peloton”, One of Many Tims, CC BY 4.0, via Wikimedia Commons.</footer>
 
 <script>
 const NS='http://www.w3.org/2000/svg',G=['#418FDE','#7B69EC','#C766CF','#FF7692','#FF8940'];
